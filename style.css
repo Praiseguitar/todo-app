@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(137, 226, 114);
+    
+}
+header h1{
+    text-align: center;
+    font-size: 40px;
+    background-color: rgb(27, 46, 18);
+    padding: 20px;
+    color: rgb(253, 251, 253);
+}
+
+/* ---------------------empty section mobile---------------- */
+.emptySectionDisplay{
+    display: none;
+}
+#emptySection{
+    padding: 30px;
+}
+.empty-todosec1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.no-todoList h2{
+    font-size: 40px;
+    font-weight: 700;
+    
+}
+.no-todoList h5{
+    font-size: 17px;
+    margin-left: 5px;
+}
+.emptyAddBtn{
+    border: none;
+    padding: 22px;
+    width: 170px;
+    border-radius: 10px;
+    font-size: 17px;
+    color:  white;
+    background-color: rgb(27, 46, 18);
+    cursor: pointer;
+}
+.emptyAddBtn span{
+    background-image: url(./assets/addList.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding: 15px;
+    margin-right: 10px;
+}
+.empty-todosec2{
+    /* border: 1px solid yellow; */
+    height: 70vh;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+
+}
+.empty-todosec2 .noList-Img{
+    background-image: url(./assets/Email-list.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 100%;
+    height: 350px;
+}
+.empty-todosec2 h2{
+    font-size: 35px;
+    margin-top: 30px;
+    font-weight: 800;
+}
+.empty-todosec2 p{
+    color: white;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* ==================================Add List Form SEction mobile============= */
+#todoFormSection{
+    padding: 30px;
+}
+#todoFormSection .addTodotxt{
+    font-size: 30px;
+}
+#todoFormSection form{
+    margin-top: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 30px;
+    /* border: 1px solid ; */
+}
+#todoFormSection form .addtodoLabel{
+    font-size: 22px;
+    font-weight:bold;
+    /* color: rgb(27, 46, 18); */
+}
+#add-todo-title-input{
+    margin-top: 10px;
+    width: 100%;
+    height: 5vh;
+    border: none;
+    outline: none;
+    font-size: 25px;
+    margin-bottom: 30px;
+    /* background-color: rgb(27, 46, 18); */
+}
+.descrip-textarea{
+    outline: none;
+    font-size: 25px;
+    width: 100%;
+    min-height: 5vh;
+    word-wrap: break-word;
+    /* resize: none; */
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    
+}
+.addTodoStatus{
+    width: 34%;
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 10px;
+    outline: none;
+}
+.addSubmitBtncontainer{
+    /* border: 1px solid; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.addSubmitBtn{
+    border: none;
+    padding: 15px;
+    width: 150px;
+    border-radius: 10px;
+    font-size: 17px;
+    color:  white;
+    background-color: rgb(27, 46, 18);
+    cursor: pointer;
+}
+
+
+/* ------------------------------todo-List-SECTION-MOBILE  */
+#todo-list-section{
+    padding: 20px;
+}
+.todo-list-container{
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+.todo-list-heads{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.listCheckbox{
+    appearance: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border: 3px solid white;
+    cursor: pointer;
+}
+.listCheckbox:checked{
+    background-color: rgb(27, 46, 18);
+}
+.todoListTitle{
+    font-size: 23px;
+}
+.completed{
+    text-decoration: line-through;
+}
+.todoListStatus{
+    background-color: rgb(27, 46, 18);
+    padding: 15px;
+    color: white;
+    border-radius: 15px;
+    font-size: 15px;
+    cursor:grab;
+}
+.todo-list-descrip-container{
+    /* border: 1px solid yellow; */
+    height: 10vh;
+    text-align: center;
+    padding: 20px;
+    margin-right: 40px;
+}
+.todo-list-descrip-display{
+    font-size: 18px;
+    color: white;
+}
+.todo-list-edit-del-btns-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.todo-list-edit-del-btns-container .todo-list-edit-del-btns{
+    border: none;
+    padding: 15px;
+    font-size: 300px;
+    width: 120px;
+    border-radius: 10px;
+    font-size: 17px;
+    color:  white;
+    background-color: green;
+    cursor: pointer;
+}
+#todo-list-del-btn{
+    background-color: rgb(223, 15, 15);
+    border: none;
+    color: white;
+    
+    font-size: 18px;
+}
+.fab{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+
+    border: none;
+    font-size: 30px;
+    color: white;
+    background: rgb(27, 46, 18);
+
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ==================desktop mode=========== */
+
+@media (min-width: 768px) {
+    body{
+        background-color: rgb(27, 46, 18);
+    
+    }
+    #emptySection{
+        background-color:rgb(137, 226, 114) ;
+        margin: auto;
+        width: 80%;
+        /* border: 2px solid; */
+        min-height: 92vh;
+        padding: 60px;
+        border-radius: 10px;
+        box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+    #todoFormSection{
+        background-color:rgb(137, 226, 114) ;
+        margin: auto;
+        width: 80%;
+        /* border: 2px solid; */
+        min-height: 92vh;
+        padding: 100px;
+        border-radius: 10px;
+        box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+    #todo-list-section{
+        background-color:rgb(137, 226, 114) ;
+        margin: auto;
+        width: 80%;
+        /* border: 2px solid; */
+        min-height: 92vh;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+    .fab{
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+
+        border: none;
+        font-size: 30px;
+        color: white;
+        background: rgb(137, 226, 114);
+
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+}

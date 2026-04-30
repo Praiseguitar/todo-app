@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>To-Do App</h1>
+    </header>
+
+    <section id="emptySection" class="">
+        <div class="empty-todosec1">
+            <div class="no-todoList">
+                <h2>TO-DO LIST</h2>
+                <h5>No TodoList</h5>
+            </div>
+            <button id="addListBtn" class="emptyAddBtn"><span></span>Add List</button>
+        </div>
+        <div class="empty-todosec2">
+            <div class="noList-Img"> 
+                <!-- background image here------ -->
+            </div>
+            <h2>There is nothing here</h2>
+            <p>Create a TodoList by clicking the add <br> list button and get started</p>
+
+        </div>
+    </section>
+
+
+
+
+
+    <!-- ----------------------Add List form Section ---------->
+    <section id="todoFormSection" class="emptySectionDisplay">
+        <h1 class="addTodotxt">ADD TODO LIST</h1>
+        <form action="#" id="todoForm">
+            <label for="addTitle" aria-label="addTitle" class="addtodoLabel">Please Input Your Title:</label> <br>
+            <input type="text" id="add-todo-title-input" maxlength="25" required>
+            <label for="addDescription" aria-label="addDescription" class="addtodoLabel">Input your Description:</label> <br>
+            <input name="addDescription" id="add-todo-description-input" class="descrip-textarea" maxlength="150"></input>
+            <label for="addTodoStatus" class="addtodoLabel">Select Your Task Status:</label> <br>
+            <select name="addTodoStaus" id="add-todo-status-selection" class="addTodoStatus" >
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Done">Done</option>
+            </select>
+            <div class="addSubmitBtncontainer">
+                <button type="button" id="todo-form-cancel-btn" class="addSubmitBtn">Cancel</button>
+                <button type="submit" id="add-todo-submit-btn" class="addSubmitBtn">Save</button>
+            </div>
+        </form>
+     </section>
+
+
+
+
+
+     <!-- <--------------------------------Todo List Task Section-------------------------> 
+
+    <section id="todo-list-section" class="emptySectionDisplay">
+
+
+        <div id="todo-display-area"></div>
+        <button id="newTaskAdd" class="fab">+</button>
+    </section>
+
+
+
+    <script src="./script.js"></script>
+
+
+    
+
+
+
+
+
+        <!-- <div id="todo-list-container" class="todo-list-container" style="display: block;">
+            <div class="todo-list-heads">
+                <input type="checkbox" name="todoCheckbox" id="todo-list-chechkbox" class="listCheckbox">
+                <h1 id="todo-list-title" class="todoListTitle">theb ajbalj jbxja</h1>
+                <strong id="todo-list-status-display" class="todoListStatus">Done</strong>
+            </div>
+            <div class="todo-list-descrip-container">
+                <p id="todo-list-description" class="todo-list-descrip-display">hihasiaphahscikashcascihasichik</p>
+            </div>
+            <div class="todo-list-edit-del-btns-container">
+                <button id="todo-list-edit-btn" class="todo-list-edit-del-btns">Edit</button>
+                <button id="todo-list-del-btn" class="todo-list-edit-del-btns">Delete</button>
+            </div>
+        </div>
+         -->
+
+</body>
+</html>
